@@ -27,4 +27,3 @@ and I build them fast, but I also love Hardware.
 
 **Tools:** FastAPI · pytest · Git & GitHub · Claude Code & Claude API
 
-**Learning next:** PX4 · ROS 2 · Gazebo
