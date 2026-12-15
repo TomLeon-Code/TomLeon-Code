@@ -2,7 +2,7 @@
 
 Student at **TUHH** (Hamburg University of Technology).
 I like building things that make decisions on their own: simulations, optimisation and autonomous systems,
-and I build them fast, with AI coding assistants as part of the team.
+and I build them fast, but I also love Hardware.
 
 ## 🚀 Projects
 
